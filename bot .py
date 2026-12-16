@@ -2638,7 +2638,7 @@ from telethon.errors import SessionPasswordNeededError, AuthKeyUnregisteredError
 
 wd_state = {}          # uid -> {'amount': int} waiting for UPI ID
 promo_state = {}       # uid -> True while waiting for a promo code
-MIN_UPI_WITHDRAW = 50
+MIN_UPI_WITHDRAW = 300
 SELL_ADMIN_FEE_PCT = 10
 
 
